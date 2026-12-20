@@ -10,11 +10,13 @@
     "start": "node src/index.ts",
     "typecheck": "tsc --noEmit",
     "start:http": "node --env-file-if-exists=.env src/http.ts",
-    "token": "node --env-file-if-exists=.env src/issue-token.ts"
+    "token": "node --env-file-if-exists=.env src/issue-token.ts",
+    "inspect": "npx @modelcontextprotocol/inspector@latest tsx src/index.ts"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "24.19.4",
+    "tsx": "^4.23.16",
     "typescript": "7.0.2"
   },
   "dependencies": {
